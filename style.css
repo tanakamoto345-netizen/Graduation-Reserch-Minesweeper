@@ -1,0 +1,38 @@
+.masthead {
+    display:flex; /*index.htmlのh1タグとsubタグを横並びに*/
+    align-items:baseline;      /* 文字のベースライン(下端の基準線)を揃える */
+    justify-content:space-between; /* 左右の端に子要素を押し出す(間を空ける) */
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--line); /* 下に1pxの線を引く(区切り線) */
+}
+.masthead h1{
+    font-size:22px;
+    font-weight: 700;
+    margin: 0;
+    color: var(--text);
+    letter-spacing: 0.02em;  /* 22px × 0.02 = 0.44px 分の字間 */
+}
+.masthead .sub{
+    font-size: 12px;
+    color: var(--text-dim);
+    letter-spacing: 0.04em;
+}
+.rig{
+    width: 100%;
+    max-width: 560px;
+}
+body{
+margin:0;              /* ブラウザ標準の余白をリセット(端に隙間ができないように) */
+min-height:100vh;      /* 画面の高さいっぱい(viewport heightの100%)を最低確保 */
+background:
+linear-gradient(var(--line-soft) 1px, transparent 1px) 0 0 / 28px 28px,
+linear-gradient(90deg, var(--line-soft) 1px, transparent 1px) 0 0 / 28px 28px,
+var(--bg);
+    color: var(--text);                    /* 文字色(全体のデフォルト) */
+font-family: 'IBM Plex Mono', monospace; /* フォント指定。IBM Plex Monoが使えなければ代わりにmonospace系フォント */
+display:flex;
+align-items:center;      /* 縦方向を中央に */
+justify-content:center;  /* 横方向を中央に */
+padding: 32px 16px;  /* 画面端とゲームの間の余白(上下32px, 左右16px) */
+}
