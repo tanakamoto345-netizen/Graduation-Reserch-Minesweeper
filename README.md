@@ -46,7 +46,7 @@ Claudeに参考のコードを作ってもらってから、オリジナル要�
 -[] 経過時間の画面は移すことができたが、ストップウォッチみたいには動かなかった。
 
 ## 前回からの改善点
- <div class="difficulty">
+- <div class="difficulty">
             <button data-level="beginner" class="active">初級 9✖9</button>
             <button data-level="intermediate">中級 16✖16</button>
             <button data-level="expert">上級 30✖16</button>
