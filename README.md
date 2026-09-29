@@ -50,7 +50,7 @@ Claudeに参考のコードを作ってもらってから、オリジナル要�
             <button data-level="beginner" class="active">初級 9✖9</button>
             <button data-level="intermediate">中級 16✖16</button>
             <button data-level="expert">上級 30✖16</button>
- - <button data-level="クラス名">のクラス名を変更することでjavaScriptと連動できるようにした
+   <button data-level="クラス名">のクラス名を変更することでjavaScriptと連動できるようにした
  - 新たにactiveクラスを作成することで挑戦する難易度に色がつけられるためわかりやすくなった
 
 ## 次回の目標
