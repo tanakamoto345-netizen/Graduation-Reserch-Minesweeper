@@ -1,8 +1,11 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
+    <meta charset="UTF-8">
     <meta name="viewpoint" content="width-device-width", initial-scale="1.0">
     <title>MINESWEEPER 地雷撤去ゲーム</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,10 +16,33 @@
             <div class="sub">除去記録盤 / FIELD UNIT</div>
         </div>
         <div class="difficulty">
-            <buttondata-level="beginner">初級 9✖9</button>
-            <buttondata-level="standard">中級 16✖16</button>
-            <buttondata-level="legend">上級 30✖16</button>
+            <button data-level="beginner" class="active">初級 9✖9</button>
+            <button data-level="intermediate">中級 16✖16</button>
+            <button data-level="expert">上級 30✖16</button>
+       
+    </div>
+    <div class="panel">
+        <div class="readouts">
+            <div class="readout mines">
+                <span class="label">残地雷</span>
+                <span class="value" id="mine-count">010</span>
+            </div>
+            <button class="face-btn" id="reset-btn" title="リセット">
+                <span class="face">😊</span>
+            </button>
+            <div class="readout timer">
+                <span class="label">経過時間</span>
+                <span class="value" id="timer">000</span>
         </div>
     </div>
+   <div class="board-wrap">
+    <div class="board" id="board"></div>
+   </div>
+   <div class="status-line" id="status"></div>
+   </div>
+   <div class="footer-note">左クリックで開く · 右クリックでフラグ · 数字マスをダブルクリックで一括開放</div>
+</div>
+ 
+<script src="script.js"></script>
 </body>
 </html>
