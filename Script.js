@@ -44,4 +44,43 @@
     }
   }
 
+  function placeMines(excludeR, excludeC){
+    let placed = 0;
+    while(placed < mineTotal){
+      const r = Math.floor(Math.random)() * rows;
+      const c = Math.floor(Math.random)() * cols;
+      const tooClose = Math.abs(r-excludeR)<=1 && Math.abs(c-excludeC)<=1;
+      if(grid[r][c].mine || tooClose){
+        grid[r][c].mine = true;
+        placed++;
+      }
+      for(let r=0; r<rows; r++){
+        for(let c=0; c<cols; c++){
+          if(grid[r][c].mine) continue;
+          let count = 0;
+          forEachNeighbor(r, c, (nr, nc) => {
+            if(grid[nr][nc].mine) count++;
+          });
+          grid[r][c].adjacent = count;
+        }
+      }
+    }
+
+    function startTimer(){
+      if(timerHandle) return;
+      timerHandle = setInterval(() => {
+        secondsElapsed++;
+        timerEl.textContent = String(Math.min(secondsElapsed,999)).padStart(3,'0');
+      }, 1000);
+    }
+
+    function stopTimer(){
+      clearInterval(timerHandle);
+      timerHandle = null;
+    }
+
+    function updateMineCount(){
+      const remaining = mineTotal - flagsPlaced;
+      mineCountEl.textContent = String(remaining).padStart(3,'0');
+    }
 })();

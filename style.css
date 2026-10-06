@@ -1,16 +1,17 @@
+
 :root{
-  --bg: #0F1B2A;
-  --panel: #16283D;
-  --panel-raised: #1C3350;
-  --line: #2A4058;
+  --bg: #0F1B2A;            
+  --panel: #16283D;         
+  --panel-raised: #1C3350;  
+  --line: #2A4058;        
   --line-soft: #223349;
-  --text: #E8EDF2;
-  --text-dim: #8CA0B8;
-  --orange: #E8541E;
-  --yellow: #F2C230;
-  --green: #4FAE7A;
- 
-  --n1: #6FA8E8;
+  --text: #E8EDF2;          
+  --text-dim: #8CA0B8;      
+  --orange: #E8541E;        
+  --yellow: #F2C230;      
+  --green: #4FAE7A;         
+
+   --n1: #6FA8E8;
   --n2: #4FAE7A;
   --n3: #E8541E;
   --n4: #B98CE8;
@@ -19,190 +20,200 @@
   --n7: #E8E8E8;
   --n8: #8CA0B8;
 }
- 
+
+
 *{ box-sizing: border-box; }
- 
+
+
 body{
-  margin:0;
-  min-height:100vh;
+  margin: 0;               
+  min-height: 100vh;       
   background:
     linear-gradient(var(--line-soft) 1px, transparent 1px) 0 0 / 28px 28px,
     linear-gradient(90deg, var(--line-soft) 1px, transparent 1px) 0 0 / 28px 28px,
     var(--bg);
   color: var(--text);
   font-family: 'IBM Plex Mono', monospace;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  padding: 32px 16px;
+  display: flex;
+  align-items: center;      /* 縦方向を中央に */
+  justify-content: center;  /* 横方向を中央に */
+  padding: 32px 16px;       /* 上下32px、左右16px */
 }
-.masthead {
-    display:flex; /*index.htmlのh1タグとsubタグを横並びに*/
-    align-items:baseline;      /* 文字のベースライン(下端の基準線)を揃える */
-    justify-content:space-between; /* 左右の端に子要素を押し出す(間を空ける) */
-    margin-bottom: 18px;
-    padding-bottom: 12px;
-    border-bottom: 1px solid var(--line); /* 下に1pxの線を引く(区切り線) */
-}
-.masthead h1{
-    font-size:22px;
-    font-weight: 700;
-    margin: 0;
-    color: var(--text);
-    letter-spacing: 0.02em;  /* 22px × 0.02 = 0.44px 分の字間 */
-}
-.masthead .sub{
-    font-size: 12px;
-    color: var(--text-dim);
-    letter-spacing: 0.04em;
-}
+
+
 .rig{
-    width: 100%;
-    max-width: 560px;
+  width: 100%;
+  max-width: 560px;
 }
-body{
-margin:0;              /* ブラウザ標準の余白をリセット(端に隙間ができないように) */
-min-height:100vh;      /* 画面の高さいっぱい(viewport heightの100%)を最低確保 */
-background:
-linear-gradient(var(--line-soft) 1px, transparent 1px) 0 0 / 28px 28px,
-linear-gradient(90deg, var(--line-soft) 1px, transparent 1px) 0 0 / 28px 28px,
-var(--bg);
-    color: var(--text);                    /* 文字色(全体のデフォルト) */
-font-family: 'IBM Plex Mono', monospace; /* フォント指定。IBM Plex Monoが使えなければ代わりにmonospace系フォント */
-display:flex;
-align-items:center;      /* 縦方向を中央に */
-justify-content:center;  /* 横方向を中央に */
-padding: 32px 16px;  /* 画面端とゲームの間の余白(上下32px, 左右16px) */
+
+.masthead{
+  display: flex;                    
+  align-items: baseline;            
+  justify-content: space-between;   
+  margin-bottom: 18px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
 }
+
+.masthead h1{
+  font-family: 'Space Grotesk', sans-serif;  
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0;
+  color: var(--text);
+  letter-spacing: 0.02em;
+}
+
+.masthead .sub{
+  font-size: 12px;
+  color: var(--text-dim);
+  letter-spacing: 0.04em;
+}
+
+
 .difficulty{
-    display: flex;
-    gap: 6px;
-    margin-bottom: 16px;
+  display: flex;
+  gap: 6px;
+  margin-bottom: 16px;
 }
+
 .difficulty button{
-    flex: 1;
-    background: var(--panel);
-    color:  var(--text);
-    border: 1px solid var(--line);
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 12px;
-    padding: 9px 4px;
-    cursor: pointer;
-    transition: border-color 0.15s ease, color 0.15s ease;
+  flex: 1;
+  background: var(--panel);
+  color: var(--text-dim);          
+  border: 1px solid var(--line);
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 12px;
+  padding: 9px 4px;
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease;
 }
+
 .difficulty button:hover{ color: var(--text); }
- 
+
 .difficulty button.active{
   color: var(--yellow);
   border-color: var(--yellow);
 }
+
+
 .panel{
-    background: var(--panel);
-    border: 1px solid var(--line);
-    padding: 16px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: 16px;
 }
 .readouts{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
   margin-bottom: 14px;
 }
+
 .readout{
   background: #0B1520;
   border: 1px solid var(--line);
   padding: 6px 12px;
-  display:flex;
-  align-items:center;
+  display: flex;
+  align-items: center;
   gap: 8px;
 }
- 
+
 .readout .label{
   font-size: 9px;
   color: var(--text-dim);
   letter-spacing: 0.08em;
 }
- 
+
 .readout .value{
   font-size: 20px;
   font-weight: 600;
   color: var(--orange);
   font-variant-numeric: tabular-nums;
   min-width: 3ch;
-  text-align:right;
+  text-align: right;
 }
- 
+
 .readout.timer .value{ color: var(--n1); }
+
+
 .face-btn{
   width: 42px;
   height: 42px;
   border: 1px solid var(--line);
   background: var(--panel-raised);
-  cursor:pointer;
+  cursor: pointer;
   font-size: 18px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   transition: transform 0.08s ease;
 }
 .face-btn:active{ transform: scale(0.92); }
- 
+
+
 .board-wrap{
   overflow: auto;
-  display:flex;
-  justify-content:center;
+  display: flex;
+  justify-content: center;
 }
+
 .board{
-    display: grid;
-    gap: 2px;
-    background: var(--line);
-    border: 1px solid var(--line);
-    padding: 2px;
-    touch-action: manipulation; 
+  display: grid;
+  gap: 2px;
+  background: var(--line);
+  border: 1px solid var(--line);
+  padding: 2px;
+  touch-action: manipulation;
 }
+
+
 .cell{
-    width: 28px;
-    height: 28px;
-    background: var(--panel-raised);
-    border: 1px solid rgba(255,255,255,0.04);
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    font-size: 13px;
-    font-weight: 700;
-    cursor: pointer;
-    user-select: none;
-    position: relative;
+  width: 28px;
+  height: 28px;
+  background: var(--panel-raised);
+  border: 1px solid rgba(255,255,255,0.04);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  user-select: none;
+  position: relative;
 }
 
 .cell.hidden:hover{ background: #22385A; }
- 
+
 .cell.revealed{
   background: #0B1520;
-  cursor:default;
+  cursor: default;
 }
- 
+
 .cell.mine-hit{ background: var(--orange); }
- 
+
+
 .cell.flag::after{
   content: "";
   width: 0; height: 0;
   border-left: 4px solid var(--yellow);
   border-top: 3px solid transparent;
   border-bottom: 3px solid transparent;
-  position:absolute;
+  position: absolute;
   left: 9px;
   top: 6px;
 }
+
 .cell.flag::before{
   content: "";
-  position:absolute;
+  position: absolute;
   left: 9px;
   top: 6px;
   width: 1.5px;
   height: 15px;
   background: var(--text-dim);
 }
- 
+
+
 .cell.mine::after{
   content: "";
   width: 10px; height: 10px;
@@ -212,14 +223,15 @@ padding: 32px 16px;  /* 画面端とゲームの間の余白(上下32px, 左右1
     0 -6px 0 -3px var(--text), 0 6px 0 -3px var(--text),
     -6px 0 0 -3px var(--text), 6px 0 0 -3px var(--text);
 }
- 
+
+
 .n1{ color: var(--n1); } .n2{ color: var(--n2); } .n3{ color: var(--n3); }
 .n4{ color: var(--n4); } .n5{ color: var(--n5); } .n6{ color: var(--n6); }
 .n7{ color: var(--n7); } .n8{ color: var(--n8); }
- 
+
 .status-line{
   margin-top: 14px;
-  text-align:center;
+  text-align: center;
   font-size: 12px;
   color: var(--text-dim);
   letter-spacing: 0.03em;
@@ -227,16 +239,17 @@ padding: 32px 16px;  /* 画面端とゲームの間の余白(上下32px, 左右1
 }
 .status-line.win{ color: var(--green); }
 .status-line.lose{ color: var(--orange); }
- 
+
+
 .footer-note{
   margin-top: 16px;
   font-size: 10.5px;
   color: var(--text-dim);
-  text-align:center;
+  text-align: center;
   line-height: 1.6;
 }
- 
+
+
 @media (max-width: 420px){
   .cell{ width: 24px; height: 24px; font-size: 11px; }
 }
- 
