@@ -6,12 +6,13 @@
 - claudeの力を借りながら、index.htmlとstyle.cssの精度を上げる
 
 ##　本日のゲーム画面
+<img width="727" height="352" alt="スクリーンショット 2026-10-06 144243" src="https://github.com/user-attachments/assets/cb78eaa2-b125-4048-be6f-175640ed9b9c" />
 
 ## 進捗
--[x] 5,6,7回目のコミットに成功した。
--[x] README.mdファイルの中を日時が最新の方が上になるように変更した。
--[x] htmlとcssの内容をclaudeの意見を参考にし、修正した。
--[x] javaScriptの中身を少し進めた
+- [x] 5,6,7回目のコミットに成功した。
+- [x] README.mdファイルの中を日時が最新の方が上になるように変更した。
+- [x] htmlとcssの内容をclaudeの意見を参考にし、修正した。
+- [x] javaScriptの中身を少し進めた
 
 ## 本日の成長点
 - 今までは、VScodeの機能を用いて、VScodeとGitHubを連動してきたが、初めてgitコマンドを用いて　VScodeとGitHubを連動することができ、成長を感じた。今後も積極的に活用していきたい。
