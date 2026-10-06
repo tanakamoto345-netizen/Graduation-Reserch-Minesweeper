@@ -1,11 +1,11 @@
 ## オリジナルマインスイーパー
 ## 2026/10/06
 
-##　目標
+## 目標
 - javaScriptの制作を進める
 - claudeの力を借りながら、index.htmlとstyle.cssの精度を上げる
 
-##　本日のゲーム画面
+## 本日のゲーム画面
 <img width="727" height="352" alt="スクリーンショット 2026-10-06 144243" src="https://github.com/user-attachments/assets/cb78eaa2-b125-4048-be6f-175640ed9b9c" />
 
 ## 進捗
