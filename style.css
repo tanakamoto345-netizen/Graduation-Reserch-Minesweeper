@@ -128,7 +128,6 @@ body{
   font-size: 20px;
   font-weight: 600;
   color: var(--orange);
-  font-variant-numeric: tabular-nums;
   min-width: 3ch;
   text-align: right;
 }
