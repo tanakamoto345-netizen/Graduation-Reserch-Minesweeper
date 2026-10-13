@@ -31,17 +31,16 @@
 - javaScriptの制作を進める
 - マインスイーパーを動かす
 
-<<<<<<< HEAD
-##　本日のゲーム画面
+## 　本日のゲーム画面
 <img width="727" height="352" alt="スクリーンショット 2026-10-06 144243" src="https://github.com/user-attachments/assets/cb78eaa2-b125-4048-be6f-175640ed9b9c" />
 
 ## 進捗
 -[x] 8回目のコミットに成功した。
 -[x] JavaScriptの制作を進めた
 -[] ゲーム画面を動かせた。
-=======
-## 本日のゲーム画面
 
+## 本日のゲーム画面
+<img width="727" height="352" alt="スクリーンショット 2026-10-06 144243" src="https://github.com/user-attachments/assets/cb78eaa2-b125-4048-be6f-175640ed9b9c" />
 ## 進捗
 - [x]　 8回目のコミットに成功した。
 - [x]　 JavaScriptの制作を進めた
