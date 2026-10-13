@@ -33,10 +33,10 @@
 ## 本日のゲーム画面
 <img width="727" height="352" alt="スクリーンショット 2026-10-06 144243" src="https://github.com/user-attachments/assets/cb78eaa2-b125-4048-be6f-175640ed9b9c" />
 ## 進捗
+
 - [x]　 8回目のコミットに成功した。
 - [x]　 JavaScriptの制作を進めた
 - [x]　 ゲーム画面を動かせた。
->>>>>>> d20d94fa5f2f3e8c04c1d683809bd2b639bdaad5
 
 ## 本日の反省点
 - ゲーム画面を動かすことができなかっった。
