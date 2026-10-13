@@ -6,6 +6,14 @@
 - ゲーム画面を表示して、マインスイーパーをできるようにする
 
 ## 本日のゲーム画面
+<img width="562" height="373" alt="スクリーンショット 2026-10-13 141504" src="https://github.com/user-attachments/assets/3f24f42f-200b-4087-80d5-be20c927e303" />
+<img width="562" height="373" alt="スクリーンショット 2026-10-13 141504" src="https://github.com/user-attachments/assets/c01d7518-1430-48d3-b4eb-5e88f4b6cf6d" />
+<img width="571" height="373" alt="スクリーンショット 2026-10-13 141513" src="https://github.com/user-attachments/assets/04787aba-8deb-47fe-8892-2bc6abd38316" />
+
+
+
+
+
 
 
 
