@@ -1,5 +1,5 @@
-<img width="2342" height="2268" alt="image" src="https://github.com/user-attachments/assets/96981c0d-780c-4257-8e33-0f07dbde2f6a" />## マインスイーパー
-
+## マインスイーパー
+<img width="605" height="549" alt="image" src="https://github.com/user-attachments/assets/c9bddb97-82af-4226-9e8c-2ab2ad3fcbb6" />
 ## 概要
  本アプリケーションは、Claudeの意見を基にして作成した「マインスイーパー」である。プレイヤーはマスを開きながら、地雷の位置を推測し、地雷を踏まずにすべての安全なマスを開くことを目的とする。
 
