@@ -86,13 +86,13 @@
 
   function buildBoardOM() {
     boardEl.innerHTML = '';
-    // 列数を指定しないと 1 列に縦並びになってしまう
+    
     boardEl.style.gridTemplateColumns = `repeat(${cols}, max-content)`;
     for (let r = 0; r < rows; r++) {
       for (let c = 0; c < cols; c++) {
         const cell = document.createElement('div');
         cell.className = 'cell hidden';
-        cell.dataset.r = r; // ハンドラ側が dataset.r / dataset.c を読むので合わせる
+        cell.dataset.r = r; 
         cell.dataset.c = c;
         cell.addEventListener('click', onCellClick);
         cell.addEventListener('contextmenu', onCellRightClick);
@@ -165,8 +165,7 @@
     }
     renderAll();
     cellEl(hitR, hitC).classList.add('mine-hit');
-  } // ← ここの閉じ括弧が抜けていたのが根本原因
-
+  } 
   function checkWin() {
     const totalCells = rows * cols;
     if (revealedCount === totalCells - mineTotal) {
@@ -183,7 +182,7 @@
         }
       }
       flagsPlaced = mineTotal;
-      updateMineCount(); // updateMineCounter ではなく updateMineCount
+      updateMineCount(); 
       renderAll();
     }
   }

@@ -36,7 +36,11 @@
 | エディタ | Visual Studio Code |
 | バージョン管理 | Git |
 | リモートリポジトリ | GitHub |
+<<<<<<< HEAD
 | 使用言語 | | HTML,CSS,JavaScript |
+=======
+| 使用言語 |HTML,CSS,JavaScript|
+>>>>>>> 2e12f6fcfca3099ed076ee57f82a09958f0f6af6
 ## 実行方法
 1.プロジェクトをダウンロードまたはクローンする。<br>
 2.index.htmlをWebブラウザで開く。<br>
