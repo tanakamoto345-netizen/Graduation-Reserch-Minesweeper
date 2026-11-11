@@ -55,7 +55,7 @@
 - CSSレイアウトの精度を上げる
 
 ## 本日のゲーム画面　 <上：ゲーム前の画面　中：ゲームクリア画面　下：ゲームオーバー画面>
-<img width="1357" height="587" alt="image" src="https://github.com/user-attachments/assets/72b55f13-6808-4f7e-b735-dee7a7be052b" />
+<img width="600" height="587" alt="image" src="https://github.com/user-attachments/assets/72b55f13-6808-4f7e-b735-dee7a7be052b" />
 <img width="561" height="395" alt="image" src="https://github.com/user-attachments/assets/32f732b1-7bb8-46ba-a01e-3e553133ae93" />
 <img width="616" height="548" alt="image" src="https://github.com/user-attachments/assets/5927080a-9b69-4ac4-ac86-d20cebad676b" />
 
