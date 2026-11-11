@@ -49,6 +49,28 @@
 ## ライセンス
 本プロジェクトは卒業研究用に制作したものである。
 
+## 2026/11/10
+
+## 目標
+- CSSレイアウトの精度を上げる
+
+## 本日のゲーム画面　 <上：ゲーム前の画面　中：ゲームクリア画面　下：ゲームオーバー画面>
+<img width="1357" height="587" alt="image" src="https://github.com/user-attachments/assets/72b55f13-6808-4f7e-b735-dee7a7be052b" />
+<img width="561" height="395" alt="image" src="https://github.com/user-attachments/assets/32f732b1-7bb8-46ba-a01e-3e553133ae93" />
+<img width="616" height="548" alt="image" src="https://github.com/user-attachments/assets/5927080a-9b69-4ac4-ac86-d20cebad676b" />
+
+## 進捗
+- [x] 13回目のコミットに成功した。
+- [x] レイアウトを変更する
+
+## 本日の感想
+- cssのレイアウトを自分らしいレイアウトに変更することができた
+- 今回のコミットは、卒業研究に大きくかかわる内容なので間違えずにできたことがよかった
+
+## 次回の目標
+- mp3ファイルを取り入れて音声を流してみたい
+  
+
 ## 2026/10/13
 
 ## 目標
