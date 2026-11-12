@@ -1,15 +1,16 @@
 
 :root{
-          
---bg: #FFA8A8;            
-  --panel: #B4B4FF;         
-  --panel-raised: #0BFF0B;  
-  --line: #2a4058;        
-  --text: #2d1414;          
-  --text-dim: #000082;
-  --orange:  #FF2E63;
-  --yellow: #E6002E;      
-  --green: #4FAE7A; 
+  --bg: #0F1B2A;            
+  --panel: #16283D;         
+  --panel-raised: #1C3350;  
+  --line: #2A4058;        
+  --line-soft: #223349;
+  --text: #E8EDF2;          
+  --text-dim: #8CA0B8;      
+  --orange: #E8541E;        
+  --yellow: #F2C230;      
+  --green: #4FAE7A;         
+
   --n1: #6FA8E8;
   --n2: #4FAE7A;
   --n3: #E8541E;
@@ -110,7 +111,7 @@ body{
 }
 
 .readout{
-  background: #6D1A6D;
+  background: #0B1520;
   border: 1px solid var(--line);
   padding: 6px 12px;
   display: flex;
@@ -120,7 +121,7 @@ body{
 
 .readout .label{
   font-size: 9px;
-  color: #ffffff;
+  color: var(--text-dim);
   letter-spacing: 0.08em;
 }
 
@@ -189,15 +190,7 @@ body{
 }
 
 .cell.mine-hit{ background: var(--orange); }
-.cell.mine::after{
-  content: "";
-  width: 10px; height: 10px;
-  border-radius: 50%;
-  background: #ffffff;
-  box-shadow:
-   0 -6px 0 -3px #FFFFFF, 0 6px 0 -3px #FFFFFF,
-    -6px 0 0 -3px #FFFFFF, 6px 0 0 -3px #FFFFFF;
-}
+
 
 .cell.flag::after{
   content: "";
@@ -218,6 +211,17 @@ body{
   width: 1.5px;
   height: 15px;
   background: var(--text-dim);
+}
+
+
+.cell.mine::after{
+  content: "";
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  background: var(--text);
+  box-shadow:
+    0 -6px 0 -3px var(--text), 0 6px 0 -3px var(--text),
+    -6px 0 0 -3px var(--text), 6px 0 0 -3px var(--text);
 }
 
 
