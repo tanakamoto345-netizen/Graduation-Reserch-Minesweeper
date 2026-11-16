@@ -37,7 +37,7 @@
 | エディタ | Visual Studio Code |
 | バージョン管理 | Git |
 | リモートリポジトリ | GitHub |
-| 使用言語 | | HTML,CSS,JavaScript |
+| 使用言語 |　HTML,CSS,JavaScript |
 
 ## 実行方法
 1.プロジェクトをダウンロードまたはクローンする。<br>
